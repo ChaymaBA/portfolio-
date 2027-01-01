@@ -108,7 +108,7 @@ window.I18N.en = {
   "edu.licence.org": "IoT & embedded systems · ISSAT Kairouan",
   "edu.cert.label": "Certifications",
   "edu.cert.hint": "Hover over a certification to see its certificate.",
-  "edu.cert.harvard_1": "Data Science: Building Machine Learning Models , HarvardX.",
+  "edu.cert.harvar_1": "Data Science: Building Machine Learning Models , HarvardX.",
   "edu.cert.tinyML": "TinyML3 : Déploiement de TinyML, HarvardX",
 
 
