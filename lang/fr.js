@@ -109,7 +109,7 @@ window.I18N.fr = {
   "edu.licence.org": "IoT & systèmes embarqués · ISSAT Kairouan",
   "edu.cert.label": "Certifications",
   "edu.cert.hint": "Survolez une certification pour voir son certificat.",
-  "edu.cert.harvard_1": "CS50's Introduction to Programming with Python (souvent abrégée CS50P), de Harvard University ",
+  "edu.cert.harvard_1": "Science des données : élaboration de modèles d’apprentissage automatique, HarvardX.",
   "edu.cert.tinyML": "TinyML3: Deploying TinyML , HarvardX",
 
 
